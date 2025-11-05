@@ -9,10 +9,10 @@ Le but est de **reprendre les bases du langage JavaScript** et de **reconstruire
 
 ## Plan de la semaine
 
-### **Jour 1 – Réveil du cerveau JavaScript**
+### **Jour 1 – Rappels sur la logique JavaScript**
 **Objectif :** Se remettre dans le bain avec les notions de base.
 
-####  Concepts à revoir :
+####  Concepts que nous allons revoir :
 - Variables : `let`, `const`, `var`
 - Types de données : `string`, `number`, `boolean`, `array`, `object`
 - Opérateurs de base : `+`, `-`, `*`, `/`, `%`, `==`, `===`
@@ -24,10 +24,6 @@ Le but est de **reprendre les bases du langage JavaScript** et de **reconstruire
    - Si tu es majeur ou non
 2. Crée une variable `notes = [12, 15, 8, 19, 10]`
    - Calcule la moyenne des notes et affiche le résultat.
-
-#### Rôle du mentor :
-> Demande-lui d’expliquer chaque ligne de son code à voix haute.  
-> Exemple : “Pourquoi tu as choisi `let` ici ?” ou “Quelle est la différence entre `==` et `===` ?”
 
 ---
 
@@ -115,6 +111,5 @@ Le but est de **reprendre les bases du langage JavaScript** et de **reconstruire
 
 ---
 
-**Ecrit avec coeur par :** [Prince Ekpinse](https://linkedin.com/in/prince-ekpinse)  
-**Programme :** Mentorat Étudiants en Informatique  
+**Ecrit avec coeur par :** [Prince Ekpinse](https://linkedin.com/in/prince-ekpinse)    
 **Semaine 1 terminée :** ✅
